@@ -1,0 +1,14 @@
+torch
+transformers
+datasets
+accelerate
+trl
+peft
+fastapi
+uvicorn
+tiktoken
+sentencepiece
+pyyaml
+gradio
+jinja2
+pydantic
